@@ -204,3 +204,39 @@ main{min-width:0}
   #snow{opacity:.30!important}
 }
 @media(prefers-reduced-motion:reduce){#snow{display:none!important}}
+
+
+/* EDITORIAL WINTER REFINEMENT — unified wordmark, calm connection hero */
+.brand b,.mobile-brand b,.wordmark{font-family:"Space Grotesk",Manrope,sans-serif!important;font-size:30px!important;font-weight:700!important;letter-spacing:-1.9px!important;line-height:1!important;color:#f1f7fc!important;display:inline-flex;align-items:baseline;gap:8px;white-space:nowrap}
+.wordmark{font-size:30px!important}
+.brand small,.mobile-brand small{font-size:9px!important;letter-spacing:3px!important;color:#8296aa!important;margin-top:8px}
+.brand b span,.mobile-brand b span{all:unset}
+.head-actions>button:first-of-type{display:none!important}
+.connect{background:radial-gradient(ellipse at 50% 57%,rgba(72,150,151,.24),transparent 35%),radial-gradient(ellipse at 80% 8%,rgba(106,122,173,.14),transparent 45%),linear-gradient(145deg,#10212c,#0b1420 60%,#111522)!important}
+.connect:before{opacity:.07!important}
+.connect:after{inset:0!important;background:linear-gradient(110deg,transparent 25%,rgba(174,235,223,.09) 48%,transparent 68%)!important;animation:sheen 14s ease-in-out infinite!important}
+.aurora{filter:blur(42px)!important;opacity:.22!important}
+.aurora-one{width:75%!important;height:110px!important;left:12%!important;top:31%!important}
+.aurora-two{width:50%!important;height:75px!important;right:4%!important;top:45%!important;opacity:.15!important}
+.orbit-map{display:none!important}
+.power-stage{isolation:isolate}
+.power-stage .ring{border-color:rgba(175,225,230,.16)!important}
+.power-stage .r1{width:158px!important;height:158px!important;border-style:solid!important}
+.power-stage .r2{width:222px!important;height:222px!important;border-style:dashed!important}
+.power-stage .r3{display:none!important}
+.power-stage .halo{width:145px!important;height:145px!important;opacity:.14!important;filter:blur(48px)!important}
+#connect{width:92px!important;height:92px!important;background:radial-gradient(circle at 34% 25%,#315a62,#101e2b 75%)!important;box-shadow:0 0 0 8px rgba(173,237,221,.06),0 0 48px rgba(111,210,194,.22),inset 0 1px rgba(255,255,255,.28)!important}
+.power-stage>b{margin-top:16px!important;font-size:10px!important;letter-spacing:2.4px!important}
+.power-stage>small{margin-top:7px!important;font-size:11px!important}
+#snow{opacity:.18!important;z-index:0!important}
+@media(max-width:760px){
+ .brand b,.mobile-brand b,.wordmark{font-size:25px!important;letter-spacing:-1.5px!important;gap:7px}
+ .brand small,.mobile-brand small{font-size:8px!important;letter-spacing:2.4px!important;margin-top:6px}
+ .connect{min-height:370px!important}
+ .power-stage{height:245px!important}
+ .power-stage .r1{width:145px!important;height:145px!important}
+ .power-stage .r2{width:205px!important;height:205px!important}
+ #connect{width:82px!important;height:82px!important}
+ .connect-head small{font-size:8px!important;letter-spacing:1px!important}
+ #snow{opacity:.12!important}
+}
