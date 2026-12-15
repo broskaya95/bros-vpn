@@ -240,3 +240,89 @@ main{min-width:0}
  .connect-head small{font-size:8px!important;letter-spacing:1px!important}
  #snow{opacity:.12!important}
 }
+
+
+/* BRØS VPN — desktop-first winter art direction v6 */
+:root{--ice:#c9f3f4;--mint:#9ce8d2;--violet:#b8a2ff;--ink:#07111b}
+body{background:radial-gradient(ellipse 75% 55% at 76% 5%,rgba(72,119,135,.22),transparent 65%),radial-gradient(ellipse 60% 50% at 95% 55%,rgba(100,77,151,.15),transparent 70%),linear-gradient(135deg,#070d14,#0b1420 52%,#100f1e)!important}
+#snow{position:fixed!important;z-index:6!important;opacity:.34!important;mix-blend-mode:screen!important;pointer-events:none!important}
+.app{z-index:1!important;max-width:1920px!important;grid-template-columns:252px minmax(0,1fr)!important}
+.sidebar{background:rgba(7,13,20,.78)!important;border-color:rgba(185,226,235,.12)!important}
+.brand b,.mobile-brand b,.wordmark{font-family:"Space Grotesk",sans-serif!important;font-size:31px!important;font-weight:700!important;letter-spacing:-2px!important;color:#f4fbff!important}
+.brand small,.mobile-brand small{color:#8ba9b6!important;letter-spacing:2.4px!important}
+main{padding:0 clamp(32px,4vw,82px) 48px!important}
+header{border-color:rgba(188,226,238,.13)!important}
+.view{padding-top:48px!important}
+.welcome{align-items:flex-end!important;margin-bottom:32px!important}
+.eyebrow{color:#9bb8c5!important;letter-spacing:2px!important}
+h1{font-size:clamp(46px,4.2vw,68px)!important;letter-spacing:-3.8px!important;font-weight:600!important}
+.welcome h1 span{background:linear-gradient(100deg,#e1faff 0%,#8fe0d1 42%,#c2aaff 100%);background-clip:text;-webkit-background-clip:text;color:transparent!important}
+.welcome p{font-size:14px!important;color:#9aaebd!important}
+.status{border-color:#b5e5e433!important;background:#b4e6ed0b!important;padding:10px 14px!important}
+.hero{grid-template-columns:minmax(0,1.55fr) minmax(310px,.78fr)!important;gap:20px!important}
+.connect{min-height:510px!important;padding:25px 28px 20px!important;border-radius:22px!important;border:1px solid rgba(169,226,227,.24)!important;background:radial-gradient(ellipse at 50% 50%,rgba(65,132,133,.25),transparent 48%),radial-gradient(ellipse at 82% 0%,rgba(108,105,159,.16),transparent 42%),linear-gradient(145deg,rgba(18,39,49,.97),rgba(8,18,29,.97) 60%,rgba(17,19,36,.97))!important;box-shadow:0 32px 100px #0008,inset 0 1px #e6ffff14!important}
+.connect:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.2;background-image:linear-gradient(rgba(185,231,236,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(185,231,236,.08) 1px,transparent 1px);background-size:54px 54px;mask-image:radial-gradient(ellipse at center,#000,transparent 76%)}
+.connect:after{inset:-30%!important;background:linear-gradient(115deg,transparent 34%,rgba(177,239,222,.10) 49%,transparent 62%)!important;animation:polarSweep 12s ease-in-out infinite!important}
+@keyframes polarSweep{0%,100%{transform:translateX(-18%) rotate(-7deg)}50%{transform:translateX(18%) rotate(7deg)}}
+.aurora{display:block!important;position:absolute;pointer-events:none;border-radius:50%;filter:blur(48px);opacity:.28;mix-blend-mode:screen}
+.aurora-one{width:62%;height:130px;left:18%;top:33%;background:linear-gradient(90deg,transparent,#58c8b3,#85b9d8,transparent);transform:rotate(-12deg);animation:auroraDrift 13s ease-in-out infinite alternate}
+.aurora-two{width:45%;height:100px;right:4%;top:48%;background:linear-gradient(90deg,transparent,#9d8ae6,transparent);transform:rotate(14deg);animation:auroraDrift 17s ease-in-out infinite alternate-reverse}
+@keyframes auroraDrift{from{transform:translate3d(-12px,-8px,0) rotate(-12deg) scaleX(.9)}to{transform:translate3d(18px,12px,0) rotate(9deg) scaleX(1.12)}}
+.connect-head{z-index:2}
+.connect-head small{color:#a7c0cc!important;font-size:10px!important;letter-spacing:1.6px!important}
+.bars{color:#a5f0d7!important}
+.power-stage{height:340px!important}
+.ring{border-color:rgba(185,238,233,.16)!important}
+.r1{width:172px!important;height:172px!important;border-color:rgba(198,248,237,.4)!important;box-shadow:0 0 70px rgba(100,221,195,.10)}
+.r2{width:238px!important;height:238px!important;border-style:dashed!important;animation:spin 80s linear infinite!important}
+.r3{display:none!important}
+.halo{width:150px!important;height:150px!important;background:#75d8c6!important;filter:blur(58px)!important;opacity:.18!important}
+#connect{width:108px!important;height:108px!important;margin-top:-72px!important;border:1px solid rgba(202,249,238,.65)!important;background:radial-gradient(circle at 34% 25%,#315b61,#0d1c29 76%)!important;color:#d9fff4!important;font-size:43px!important;box-shadow:0 0 0 9px rgba(155,237,218,.07),0 0 58px rgba(93,220,193,.2),inset 0 1px rgba(255,255,255,.3)!important}
+#connect:hover{transform:scale(1.045)!important;box-shadow:0 0 0 13px rgba(155,237,218,.09),0 0 72px rgba(93,220,193,.34)!important}
+.power-stage>b{font-size:11px!important;letter-spacing:2.4px!important;color:#d5f3ed!important}
+.power-stage>small{font-size:12px!important;color:#91a9b5!important}
+.connect-foot{border-color:rgba(185,226,235,.2)!important;padding-top:17px!important}
+.connect-foot small{color:#90aeba!important;font-size:9px!important;letter-spacing:1.6px!important}
+.connect-foot b{font-size:14px!important}
+.connect-foot button{padding:11px 14px!important;border-radius:10px!important;background:#b6dfff0c!important;color:#c6b7ff!important}
+.right-col{grid-template-rows:minmax(0,1fr) minmax(0,1fr)!important;gap:20px!important}
+.panel{border-color:rgba(179,219,232,.16)!important;background:linear-gradient(145deg,rgba(19,31,43,.94),rgba(10,17,28,.95))!important;border-radius:18px!important;box-shadow:0 24px 60px #0005!important}
+.route,.membership{padding:24px!important}
+.panel-title h2{font-size:21px!important}
+.route-select{margin-top:24px!important;padding:17px 14px!important;border-radius:12px!important;background:rgba(185,222,238,.055)!important;border-color:#b7ddeb2b!important}
+.route-select span b{font-size:13px!important}.route-select span small{font-size:10px!important}
+.route-foot{font-size:10px!important;margin-top:18px!important}
+.membership{background:radial-gradient(ellipse at 100% 0%,rgba(161,134,231,.24),transparent 55%),linear-gradient(145deg,#211f36,#111724)!important;border-color:#b9a4ff38!important}
+.membership h2{font-size:34px!important;letter-spacing:-1.6px!important}
+.membership p{font-size:12px!important;line-height:1.65!important}
+.membership button{font-size:11px!important;margin-top:12px!important}
+.section-title{margin-top:34px!important}
+.section-title h2{font-size:22px!important}
+.metrics{gap:15px!important}
+.metric{padding:20px!important;border-radius:15px!important}
+.metric>b{font-size:32px!important}
+.mobile-nav{z-index:8!important}
+@media(max-width:1100px) and (min-width:761px){main{padding:0 26px 30px!important}.hero{grid-template-columns:minmax(0,1fr)!important}.right-col{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:auto!important}.connect{min-height:490px!important}.power-stage{height:320px!important}}
+@media(max-width:760px){
+ #snow{z-index:6!important;opacity:.22!important}
+ main{padding:0 16px 22px!important}
+ header{height:82px!important}
+ .mobile-brand{gap:4px!important}
+ .mobile-brand b{font-size:26px!important}
+ .mobile-brand small{font-size:8px!important;letter-spacing:2px!important}
+ .view{padding-top:30px!important}
+ .welcome h1{font-size:clamp(40px,10vw,54px)!important;letter-spacing:-2.7px!important}
+ .welcome p{font-size:12px!important}
+ .hero{grid-template-columns:minmax(0,1fr)!important;gap:13px!important}
+ .connect{min-height:410px!important;padding:18px!important;border-radius:20px!important}
+ .power-stage{height:275px!important}
+ .r1{width:148px!important;height:148px!important}.r2{width:208px!important;height:208px!important}
+ #connect{width:88px!important;height:88px!important;font-size:36px!important;margin-top:-54px!important}
+ .power-stage>b{font-size:10px!important;letter-spacing:2px!important}
+ .power-stage>small{font-size:11px!important}
+ .right-col{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;gap:12px!important}
+ .route,.membership{padding:18px!important}
+ .panel-title h2{font-size:17px!important}
+ .membership h2{font-size:29px!important}
+ .metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
