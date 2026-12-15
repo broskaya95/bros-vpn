@@ -85,3 +85,56 @@ footer{border-color:#c3dcff14;color:#6d7a8c;margin-top:30px}
 @media(max-width:1100px){.hero{grid-template-columns:1.2fr .8fr}.connect{min-height:400px}.power-stage{height:280px}}
 @media(max-width:760px){main{padding:0 16px 20px}.view{padding-top:29px}.welcome h1{font-size:clamp(39px,10vw,54px);letter-spacing:-2.8px}.welcome p{font-size:11px}.hero{grid-template-columns:1fr}.connect{min-height:390px;padding:18px}.power-stage{height:275px}.orbit-map{width:min(80%,330px)}.r3{width:270px;height:270px}.right-col{grid-template-columns:1fr 1fr}.route,.membership{padding:14px 12px}.section-title{margin-top:28px}.section-title h2{font-size:17px}.metrics{gap:8px}.metric{padding:13px}.metric>b{font-size:25px}.panel{border-radius:13px}.connect{border-radius:16px}.head-actions>small{display:none}}
 @media(max-width:370px){.right-col{grid-template-columns:1fr}.power-stage{height:250px}}
+
+
+/* BRØS VPN — HOLIDAY / NORTHERN LIGHTS DESIGN SYSTEM */
+:root{--bg:#070b12;--ice:#d9f3ff;--frost:#91d9f2;--pine:#9be7ca;--berry:#d8a6c8;--gold:#f2d49a}
+html{background:#070b12}body{background:radial-gradient(ellipse at 70% 4%,rgba(75,117,166,.25),transparent 34%),radial-gradient(ellipse at 14% 82%,rgba(44,103,94,.12),transparent 35%),#070b12}
+body:before{z-index:0;background:radial-gradient(ellipse 75% 34% at 70% 0%,rgba(89,144,177,.22),transparent 72%),radial-gradient(ellipse 40% 40% at 0% 50%,rgba(43,89,82,.12),transparent 75%),linear-gradient(130deg,#070b12,#0b1020 52%,#0a1118)}
+body:after{content:"";position:fixed;z-index:0;pointer-events:none;inset:0 0 auto;height:3px;background:linear-gradient(90deg,transparent,#9ee6d4 18%,#eacb96 35%,#b5a2ff 52%,#e6b9d1 72%,transparent);opacity:.8;filter:drop-shadow(0 0 7px #b8dfff)}
+#snow{z-index:6;opacity:1;mix-blend-mode:screen}
+.app{z-index:1;max-width:1920px;grid-template-columns:260px minmax(0,1fr)}
+.sidebar{background:rgba(6,11,17,.88);border-right:1px solid rgba(188,226,240,.13);box-shadow:12px 0 60px #0003}
+.brand b,.mobile-brand b{font-size:30px;letter-spacing:-2.3px}.brand b span,.mobile-brand b span{font-size:.53em;letter-spacing:2px;color:#a6c6d6;vertical-align:middle;margin-left:5px}
+.brand small,.mobile-brand small{color:#8ba4b5}
+header{border-bottom:1px solid rgba(190,224,239,.13)}
+.head-actions>button:first-of-type{color:#d8f2ff;border-color:#b9e4f333;background:linear-gradient(145deg,#193044,#131d2b);font-size:17px}
+.head-actions>button:first-of-type:hover{transform:rotate(22deg);box-shadow:0 0 24px #a5e8ff55}
+.welcome h1{font-size:clamp(48px,5.2vw,76px);letter-spacing:-4.6px}
+.welcome h1 span{background:linear-gradient(100deg,#dff7ff,#9ce0d4 43%,#c2aaff);background-clip:text;color:transparent}
+.welcome p{color:#a1b3c4}
+.status{border-color:#bce5ef29;background:#10202a99}
+.hero{grid-template-columns:minmax(0,1.7fr) minmax(320px,.78fr);gap:20px}
+.connect{min-height:510px;overflow:hidden;border:1px solid #b6e4ed33;border-radius:22px;background:radial-gradient(ellipse at 50% 50%,#27475b80,transparent 48%),radial-gradient(ellipse at 80% 10%,#45634d55,transparent 45%),linear-gradient(145deg,#132532,#0a1420 55%,#111827);box-shadow:0 30px 100px #0009,inset 0 1px #effaff18}
+.connect:before{opacity:.15;background-image:linear-gradient(#c9edff14 1px,transparent 1px),linear-gradient(90deg,#c9edff14 1px,transparent 1px);background-size:46px 46px;mask-image:radial-gradient(ellipse at center,#000,transparent 72%)}
+.connect:after{content:"";position:absolute;inset:-40%;pointer-events:none;background:conic-gradient(from 20deg at 50% 50%,transparent 0 20%,#b7eddf10 27%,transparent 38% 58%,#b4a1ff12 65%,transparent 78%);animation:polarSpin 34s linear infinite}
+@keyframes polarSpin{to{transform:rotate(360deg)}}
+.aurora{filter:blur(30px);mix-blend-mode:screen;opacity:.5}
+.aurora-one{height:170px;background:linear-gradient(90deg,transparent,#58c7b1,#b7e5d7,#7c91d9,transparent);animation:auroraWave 10s ease-in-out infinite alternate}
+.aurora-two{height:120px;background:linear-gradient(90deg,transparent,#8e7dd1,#8ed8c3,transparent);opacity:.35;animation:auroraWave 15s ease-in-out infinite alternate-reverse}
+.orbit-map{width:min(72%,470px);border-color:#b8e4ee25;animation:orbitPulse 7s ease-in-out infinite}
+.orbit-map:before,.orbit-map:after{border-color:#b8e4ee30}
+.orbit-core{width:72px;height:72px;color:#e5faff;background:radial-gradient(circle at 30% 20%,#47717a,#182e3b 70%);border-color:#b7efdf99;box-shadow:0 0 0 13px #a6e8d00d,0 0 70px #83d8c788}
+.node-a,.node-b,.node-c{box-shadow:0 0 17px 5px #b6eaff66}
+.power-stage{height:340px}
+.r1{width:190px;height:190px}.r2{width:270px;height:270px}.r3{width:350px;height:350px}
+.ring{border-color:#bce7ef35}
+.halo{background:#8adbc9;opacity:.25}
+#connect{width:98px;height:98px;border-color:#c1f0e2;background:radial-gradient(circle at 30% 20%,#385e60,#101d2a 74%);color:#e2fff7;box-shadow:0 0 0 10px #9de8d00e,0 0 65px #81ddc577,inset 0 1px #fff8;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+#connect:hover{transform:scale(1.09);box-shadow:0 0 0 16px #9de8d01a,0 0 95px #81ddc799}
+.power-stage>b{color:#dff9f4;letter-spacing:2.8px}
+.connect-foot{border-color:#b9e3ed2a}
+.connect-foot small{color:#a6bdc9}.connect-foot b{font-size:13px}
+.panel{border-radius:17px;border-color:#b7e1ed22;background:linear-gradient(145deg,rgba(20,36,49,.92),rgba(10,18,29,.97));box-shadow:0 20px 60px #0005,inset 0 1px #fff1}
+.route-select{border-color:#b7e1ed30;background:#c1eaff0b}
+.membership{background:radial-gradient(ellipse at 100% 0%,#9d8bdc35,transparent 58%),linear-gradient(145deg,#1d2938,#101723);border-color:#b6c8ef3b}
+.metric{background:linear-gradient(145deg,#142536,#0b1722)}
+.upgrade{background:linear-gradient(145deg,#1b3440,#211b32);border-color:#a6e0d33a}
+.nav.active{box-shadow:inset 2px 0 #9de5d1;background:linear-gradient(100deg,#9de5d11a,#a98aff0b)}
+.section-title h2{font-size:22px}
+.metric,.route,.membership,.activity,.quick,.price-card,.setting-card{transition:transform .28s,border-color .28s,box-shadow .28s}
+.metric:hover,.route:hover,.membership:hover,.activity:hover,.quick:hover,.price-card:hover,.setting-card:hover{transform:translateY(-3px);border-color:#b5e5e755;box-shadow:0 24px 65px #0006}
+@media(min-width:1200px){main{padding:0 clamp(36px,4.2vw,88px) 42px}.view{padding-top:48px}.welcome{margin-bottom:38px}.hero{grid-template-columns:minmax(0,1.72fr) minmax(320px,.78fr)}.connect{min-height:520px}.power-stage{height:350px}.metrics{gap:16px}.metric{padding:22px}}
+@media(max-width:1100px) and (min-width:761px){.app{grid-template-columns:220px minmax(0,1fr)}main{padding:0 24px 28px}.hero{grid-template-columns:1fr}.right-col{grid-template-columns:1fr 1fr}.connect{min-height:460px}}
+@media(max-width:760px){body{background:#080e17}body:before{background:radial-gradient(ellipse 90% 25% at 70% 0%,#315d6c44,transparent 75%),linear-gradient(145deg,#080d15,#101326 70%,#09141a)}.app{display:block}.brand b,.mobile-brand b{font-size:24px}.mobile-brand b span{font-size:11px}.head-actions>button:first-of-type{font-size:16px}.welcome h1{font-size:clamp(39px,10vw,55px);letter-spacing:-2.7px}.welcome h1 span{background:linear-gradient(100deg,#dff7ff,#91dfcf 45%,#c1a6ff);background-clip:text;color:transparent}.connect{min-height:400px;border-radius:20px;background:radial-gradient(ellipse at 50% 50%,#34566c99,transparent 52%),radial-gradient(ellipse at 90% 8%,#61774b44,transparent 45%),linear-gradient(145deg,#152b38,#0b1724 58%,#17182a)}.power-stage{height:285px}.orbit-map{width:min(82%,340px)}.r1{width:150px;height:150px}.r2{width:205px;height:205px}.r3{width:265px;height:265px}.orbit-core{width:62px;height:62px}.connect-head small{font-size:8px;letter-spacing:1px}.connect-foot b{font-size:12px}.right-col{grid-template-columns:1fr 1fr}.mobile-nav{background:rgba(7,13,20,.94);border-top-color:#b8e4ed25}.mobile-nav button.active{color:#b9f1e0}.metric:hover,.route:hover,.membership:hover,.activity:hover,.quick:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.connect:after,.aurora,.orbit-map{animation:none!important}}
