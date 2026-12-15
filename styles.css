@@ -47,5 +47,5 @@ footer{display:flex;justify-content:space-between;margin-top:26px;padding-top:14
 .spark-a{top:24%;left:23%;font-size:17px;color:#a78aff;animation-delay:-1s}.spark-b{top:30%;right:22%;font-size:22px;color:#9beaff;animation-delay:-3s}.spark-c{top:68%;right:29%;font-size:15px;color:#e6dcff;animation-delay:-2s}
 @keyframes sparkDrift{0%,100%{transform:translate3d(0,0,0) rotate(0);opacity:.5}50%{transform:translate3d(5px,-12px,0) rotate(35deg);opacity:1}}
 #snow{z-index:8;opacity:.96;mix-blend-mode:screen}
-@media(max-width:760px){.mobile-brand .wordmark{font-size:27px!important}.connect{min-height:410px}.power-stage{height:278px}#connect{width:108px;height:108px;border-radius:32px}.power-glyph{font-size:42px}.#snow{opacity:.96}}
+@media(max-width:760px){.mobile-brand .wordmark{font-size:27px!important}.connect{min-height:410px}.power-stage{height:278px}#connect{width:108px;height:108px;border-radius:32px}.power-glyph{font-size:42px}#snow{opacity:.96}}
 @media(prefers-reduced-motion:reduce){#snow{opacity:.9!important}.link-state i,.winter-spark,#connect:after{animation:none!important}}
